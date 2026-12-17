@@ -35,9 +35,10 @@ label{font-size:14px;font-weight:700}input,select,textarea{width:100%;margin-top
 .note{font-size:13px;color:var(--muted)}
 .info{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
 .info div{background:#1e1e1e;border:1px solid var(--line);border-radius:16px;padding:20px}
+#about .lead{font-size:21px;font-weight:800;color:#fff;line-height:1.45;margin:8px 0 12px;padding-left:15px;border-left:3px solid var(--accent)}#about .intro{max-width:64ch;margin:0;color:#deded6}#about .grid{margin-top:26px}
 footer{max-width:1080px;margin:auto;padding:10px 20px 110px;color:var(--muted);font-size:14px}
 .mobile-call{display:none}
-@media(max-width:760px){.menu a:not(.call){display:none}.grid,.info,form{grid-template-columns:1fr}section{padding:26px 20px}.hero-in{padding:52px 20px}
+@media(max-width:760px){.menu a:not(.call){display:none}.grid,.info,form{grid-template-columns:1fr}#about .lead{font-size:19px}section{padding:26px 20px}.hero-in{padding:52px 20px}
 .mobile-call{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:20;background:var(--brand);color:#111;justify-content:center;padding:16px;border-radius:14px;font-weight:800;box-shadow:0 10px 30px rgba(0,0,0,.22)}}
 </style>
 </head>
@@ -56,9 +57,8 @@ footer{max-width:1080px;margin:auto;padding:10px 20px 110px;color:var(--muted);f
 
 <main>
 <section id="about"><h2>대표소개</h2>
-<img src="representative-crop.jpg" alt="대표 공인중개사" style="width:min(340px,100%);border-radius:18px;border:3px solid var(--accent);display:block;margin:18px 0;object-fit:cover;aspect-ratio:4/4.4">
-<p class="sub">동네를 아는 중개, 급하지 않게 정확하게.</p>
-<p>펭귄공인중개사사무소는 전남광주통합특별시 남구 주월동 광주 참병원 옆, 106호에 자리한 공인중개사사무소입니다.</p>
+<p class="lead">동네를 아는 중개, 급하지 않게 정확하게.</p>
+<p class="intro">펭귄공인중개사사무소는 전남광주통합특별시 남구 주월동 광주 참병원 옆, 106호에 자리한 공인중개사사무소입니다.</p>
 <div class="grid">
 <div class="tile"><b>매매 · 전세 · 월세</b>건물, 아파트, 토지, 원룸 등</div>
 <div class="tile"><b>매물 접수</b>전화 또는 아래 양식으로 간편 접수</div>
