@@ -41,7 +41,6 @@
       "url": "https://seo920412-commits.github.io/portfolio/mathtop/",
       "image": "https://seo920412-commits.github.io/portfolio/mathtop/og.png",
       "telephone": "+82-10-4240-2107",
-      "priceRange": "월 25만원~",
       "currenciesAccepted": "KRW",
       "address": {
         "@type": "PostalAddress",
@@ -241,11 +240,6 @@ header{position:sticky;top:0;z-index:60;background:rgba(10,17,34,.88);backdrop-f
 .step ul{margin-top:12px;display:grid;gap:7px}
 .step li{position:relative;padding-left:16px;font-size:13.4px;color:#C9D1DF}
 .step li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:1px;background:var(--gold)}
-.grades{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
-.grade{border:1px solid var(--line);border-radius:16px;padding:22px 22px 24px;background:rgba(212,175,55,.04)}
-.grade h4{font-size:17px;color:var(--gold-3);margin-bottom:6px}
-.grade .k{font-size:12px;letter-spacing:.14em;color:var(--gold-2);text-transform:uppercase}
-.grade p{font-size:14px;color:#CDD5E2;margin:8px 0 0;line-height:1.6}
 .note-line{margin-top:22px;padding:16px 20px;border-left:2px solid var(--gold);background:rgba(212,175,55,.055);border-radius:0 12px 12px 0;font-size:14px;color:#D9E0EB}
 .note-line b{color:#fff}
 
@@ -337,14 +331,11 @@ header{position:sticky;top:0;z-index:60;background:rgba(10,17,34,.88);backdrop-f
 
 /* ---------- footer ---------- */
 footer{border-top:1px solid rgba(212,175,55,.2);background:#080E1B;padding:48px 0 30px}
-.foot{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px}
+.foot{display:block}
 .foot-brand{display:flex;gap:14px;align-items:flex-start}
 .foot-brand svg{width:44px;height:44px;flex:0 0 auto}
 .foot-brand b{font-family:var(--serif);font-size:17px;display:block;color:#fff}
 .foot-brand p{font-size:12.6px;color:var(--muted-2);margin:7px 0 0;line-height:1.7}
-.foot h4{font-family:var(--sans);font-size:11.5px;letter-spacing:.15em;color:var(--gold);text-transform:uppercase;margin-bottom:12px}
-.foot ul{display:grid;gap:7px;font-size:13.2px;color:var(--muted)}
-.foot a:hover{color:var(--gold-3)}
 .foot-bottom{margin-top:30px;padding-top:18px;border-top:1px solid var(--line-soft);font-size:11.8px;color:#6E7889;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;line-height:1.7}
 
 /* ---------- modal ---------- */
@@ -383,13 +374,11 @@ footer{border-top:1px solid rgba(212,175,55,.2);background:#080E1B;padding:48px 
   .dir{grid-template-columns:1fr;gap:30px}
   .princ{grid-template-columns:1fr 1fr}
   .flow{grid-template-columns:1fr}
-  .grades{grid-template-columns:1fr}
   .rev-grid{grid-template-columns:1fr}
   .blog-grid{grid-template-columns:1fr}
   .faq{grid-template-columns:1fr}
   .book-in{grid-template-columns:1fr;gap:30px}
   .info-grid{grid-template-columns:1fr;gap:18px}
-  .foot{grid-template-columns:1fr 1fr}
   .menu{display:none}
 }
 @media(max-width:760px){
@@ -420,7 +409,7 @@ footer{border-top:1px solid rgba(212,175,55,.2);background:#080E1B;padding:48px 
   .card-form{padding:24px 20px}
   .mbar{display:block}
   body{padding-bottom:76px}
-  .foot{grid-template-columns:1fr;gap:24px;padding-bottom:8px}
+  .foot{padding-bottom:8px}
   .foot-bottom{margin-top:24px}
   .modal{align-items:flex-end}
   .dir-quote{font-size:20px;padding-left:16px}
@@ -629,23 +618,6 @@ footer{border-top:1px solid rgba(212,175,55,.2);background:#080E1B;padding:48px 
         </ul>
       </article>
     </div>
-    <div class="grades">
-      <div class="grade">
-        <span class="k">Elementary</span>
-        <h4>초등</h4>
-        <p>연산 정확도 + 현행·선행. 점수보다 수학을 대하는 태도와 공부 습관을 먼저 잡습니다.</p>
-      </div>
-      <div class="grade">
-        <span class="k">Middle</span>
-        <h4>중등</h4>
-        <p>내신 + 서술형. 학교별 기출과 채점 기준을 함께 보며 감점이 어디서 생겼는지 짚습니다.</p>
-      </div>
-      <div class="grade">
-        <span class="k">High</span>
-        <h4>고등</h4>
-        <p>내신 집중 + 수능 유형. 고2 함수·미적분에서 그래프를 읽어야 할 때 무너지지 않게 연결합니다.</p>
-      </div>
-    </div>
     <p class="note-line"><b>시험 4주 전부터는 내신 대비로 전환합니다.</b> 수완하나중·성덕중·수완중·장덕중·진흥중·정광중, 성덕고·장덕고·수완고의 기출 유형 정리 → 시간을 재는 실전 모의 → 오답 총정리 순서입니다.</p>
   </div>
 </section>
@@ -702,18 +674,6 @@ footer{border-top:1px solid rgba(212,175,55,.2);background:#080E1B;padding:48px 
         <h3>수학과외, 과외일까요, 학원일까요?</h3>
         <p>과외처럼 1:1로 가르치고, 학원처럼 꾸준히 관리하는 방식.</p>
         <span class="meta"><span>2026. 11. 28.</span><b>읽기 →</b></span>
-      </a>
-      <a class="post" href="https://m.blog.naver.com/PostView.naver?blogId=mathtop26&logNo=224513029533" target="_blank" rel="noopener">
-        <span class="cat">겨울방학 · 단원 점검</span>
-        <h3>이번 겨울엔 ‘한 학년 전’ 단원부터 보세요</h3>
-        <p>새 학년에 막히는 곳은 대부분 한 학년 전 단원입니다.</p>
-        <span class="meta"><span>2026. 12. 12.</span><b>읽기 →</b></span>
-      </a>
-      <a class="post" href="https://m.blog.naver.com/PostView.naver?blogId=mathtop26&logNo=224444860409" target="_blank" rel="noopener">
-        <span class="cat">출처 분석 · 고1</span>
-        <h3>OO고 1학년 2학기 중간고사 출처분석</h3>
-        <p>공통수학2 21문항을 부교재와 한 문항씩 대조한 기록.</p>
-        <span class="meta"><span>2026. 10. 17.</span><b>읽기 →</b></span>
       </a>
     </div>
     <div class="blog-more">
@@ -897,31 +857,12 @@ footer{border-top:1px solid rgba(212,175,55,.2);background:#080E1B;padding:48px 
         </svg>
         <div>
           <b>더최선수학교습소</b>
-          <p>정쌤 수학연구소 · 초·중·고 1:1 수학 전문<br>광주서부교육지원청 제 10024호</p>
+          <p>광주서부교육지원청 제 10024호</p>
         </div>
-      </div>
-      <div>
-        <h4>Contact</h4>
-        <ul>
-          <li><a href="tel:01042402107">전화 010-4240-2107</a></li>
-          <li><a href="sms:01042402107">문자 상담</a></li>
-          <li>광주광역시 광산구 임방울대로 376</li>
-          <li>3층 304호 (수완동 958)</li>
-        </ul>
-      </div>
-      <div>
-        <h4>바로가기</h4>
-        <ul>
-          <li><a href="https://m.blog.naver.com/mathtop26" target="_blank" rel="noopener">네이버 블로그</a></li>
-          <li><a href="https://www.instagram.com/mathtop2026" target="_blank" rel="noopener">인스타그램</a></li>
-          <li><a href="https://m.place.naver.com/place/2083422183/home" target="_blank" rel="noopener">네이버 플레이스</a></li>
-          <li><a href="#booking">1:1 상담예약</a></li>
-        </ul>
       </div>
     </div>
     <div class="foot-bottom">
-      <span>© 2026 더최선수학교습소. All rights reserved.</span>
-      <span>교습과목 수학 · 교습비는 상담 시 안내 (주 3회 기준 초등 25만 원~ / 중등 28만 원~ / 고등 33만 원~)</span>
+      <span>© 2026 더최선수학교습소</span>
     </div>
   </div>
 </footer>
