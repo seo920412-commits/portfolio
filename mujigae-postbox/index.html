@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>무지개 우편함 — 무지개 우체국에 사연 보내기</title>
+<meta name="description" content="무지개다리 건넌 아이와 함께했던 소중한 기억을 적어 보내 주시면, 무지개 우체국(@mujigae_post)이 한 통 한 통 정성껏 읽고 인스타툰과 숏폼 이야기로 엮어 전해드립니다.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FBF4E8">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   무지개 우편함 — warm ivory letter-desk
+   ============================================================ */
+:root{
+  --paper:#FBF4E8; --paper-2:#F7EDDD; --card:#FFFCF6; --card-2:#FFF8EC;
+  --ink:#2B2521; --mute:#7A6A5C; --faint:#A0907F;
+  --line:#EADDC9; --line-2:#F2E8D8;
+  --rose:#B3747B; --rose-deep:#8C4F58; --plum:#6C4652;
+  --peach:#E3A184; --gold:#C6A168; --sage:#8B9E7C; --lilac:#A899B8; --sky:#9DAFC0;
+  --rainbow:linear-gradient(90deg,#E9A7AE 0%,#EDC08F 20%,#EAD594 38%,#AEC79F 57%,#9DBBC9 78%,#B4A6C7 100%);
+  --serif:"Noto Serif KR","Gowun Batang",Georgia,"Times New Roman",serif;
+  --hand:"Gowun Batang","Noto Serif KR",Georgia,serif;
+  --shadow:0 2px 3px rgba(74,52,40,.03), 0 22px 48px -34px rgba(74,52,40,.42);
+  --shadow-lg:0 4px 8px rgba(74,52,40,.04), 0 44px 90px -52px rgba(74,52,40,.55);
+  color-scheme:light;
+}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;color:var(--ink);overflow-x:clip;
+  font:16px/1.7 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  word-break:keep-all;-webkit-font-smoothing:antialiased;
+  background:
+    radial-gradient(120% 70% at 102% -4%, rgba(233,167,174,.16), rgba(233,167,174,0) 58%),
+    radial-gradient(90% 60% at -8% 22%, rgba(174,199,159,.13), rgba(174,199,159,0) 60%),
+    radial-gradient(80% 50% at 50% 108%, rgba(198,161,104,.10), rgba(198,161,104,0) 60%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='150' height='150'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='150' height='150' filter='url(%23n)' opacity='0.05'/></svg>"),
+    var(--paper);
+}
+h1,h2,h3,h4{margin:0;letter-spacing:-.02em;line-height:1.24}
+p{margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit}
+svg{display:block}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:99;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+@media(max-width:520px){.wrap{padding:0 18px}}
+
+/* top rainbow hairline */
+.rainbow-rule{height:3px;background:var(--rainbow);opacity:.9}
+
+/* ---------- nav ---------- */
+.nav{position:sticky;top:0;z-index:50;background:rgba(251,244,232,.86);backdrop-filter:blur(14px) saturate(1.15);border-bottom:1px solid rgba(234,221,201,.75)}
+.nav-in{max-width:1120px;margin:0 auto;padding:0 24px;height:68px;display:flex;align-items:center;gap:10px}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:15.5px;letter-spacing:-.02em}
+.brand .mark{
+  width:34px;height:34px;border-radius:50%;background:#FFFDF8;display:grid;place-items:center;flex:0 0 auto;
+  box-shadow:0 0 0 1px #EFE1CC, 0 8px 16px -12px rgba(108,70,82,.55)
+}
+.brand em{
+  font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.06em;color:var(--rose-deep);
+  background:linear-gradient(180deg,#FCEFEC,#FAE7E5);border:1px solid #F0D6D2;padding:3px 8px;border-radius:999px
+}
+.nav-sp{flex:1}
+.nav .ig{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:12.5px;font-weight:700;color:var(--mute);border:1px solid var(--line);background:rgba(255,253,248,.7);padding:8px 12px;border-radius:999px;transition:.16s}
+.nav .ig:hover{border-color:#E2C6C6;color:var(--rose-deep);background:#fff}
+@media(max-width:700px){.nav-in{padding:0 18px;height:62px}.brand em{display:none}.nav .ig span.full{display:none}}
+@media(max-width:420px){.nav .btn.small{padding:0 13px;font-size:12.5px}}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 24px;border-radius:13px;
+  border:1px solid transparent;text-decoration:none;font-weight:800;font-size:14.5px;cursor:pointer;
+  color:#FFF9F2;background:linear-gradient(180deg,#9C5A64,#83434E);
+  box-shadow:0 12px 26px -16px rgba(131,67,78,.85), inset 0 1px 0 rgba(255,255,255,.16);
+  transition:transform .16s, box-shadow .16s, background .16s, border-color .16s
+}
+.btn:hover{transform:translateY(-1px);background:linear-gradient(180deg,#8E4E58,#74353F);box-shadow:0 16px 30px -16px rgba(131,67,78,.9), inset 0 1px 0 rgba(255,255,255,.18)}
+.btn:active{transform:translateY(0)}
+.btn.line{background:#FFFDF8;color:var(--rose-deep);border-color:#E4D3C3;box-shadow:0 1px 2px rgba(74,52,40,.04)}
+.btn.line:hover{background:#fff;border-color:#D9BDBC}
+.btn.small{height:40px;padding:0 16px;font-size:13px;border-radius:11px;box-shadow:0 8px 18px -14px rgba(131,67,78,.8)}
+.btn:disabled{opacity:.55;cursor:not-allowed;transform:none}
+.btn svg{flex:0 0 auto}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line-2);
+  background:
+    radial-gradient(90% 80% at 88% 0%, rgba(252,226,222,.85) 0%, rgba(252,226,222,0) 62%),
+    radial-gradient(70% 70% at 2% 8%, rgba(255,246,226,.95) 0%, rgba(255,246,226,0) 64%),
+    linear-gradient(180deg,#FDF8EF 0%,#FBF2E4 70%,#F9EFE0 100%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--rainbow);opacity:.35}
+.hero-rainbow{position:absolute;right:-90px;bottom:-120px;width:660px;height:auto;opacity:.62;pointer-events:none;z-index:0;
+  -webkit-mask-image:linear-gradient(to bottom,#000 62%,rgba(0,0,0,.35) 88%,rgba(0,0,0,0) 100%);
+  mask-image:linear-gradient(to bottom,#000 62%,rgba(0,0,0,.35) 88%,rgba(0,0,0,0) 100%)}
+.hero-in{max-width:1120px;margin:0 auto;padding:clamp(46px,6vw,84px) 24px clamp(40px,5vw,66px);display:grid;gap:clamp(34px,4.4vw,58px);position:relative;z-index:2}
+@media(min-width:960px){.hero-in{grid-template-columns:1.04fr .96fr;align-items:center}}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:11px;font-weight:800;letter-spacing:.19em;color:var(--rose-deep);text-transform:uppercase}
+.eyebrow svg{flex:0 0 auto}
+.hero h1{margin:20px 0 0;font-family:var(--serif);font-weight:600;font-size:clamp(29px,4.7vw,47px);letter-spacing:-.035em;line-height:1.3;animation:rise .8s .04s both}
+.hero h1 span{display:block;background:linear-gradient(96deg,#8C4F58 0%,#9A5F70 44%,#7C6C8B 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.brush{width:124px;height:5px;border-radius:99px;margin-top:18px;background:var(--rainbow);opacity:.7}
+.lede{margin:22px 0 0;max-width:45ch;color:#6F6154;font-size:clamp(14.5px,1.6vw,16px);line-height:1.86;animation:rise .8s .12s both}
+.lede b{color:var(--ink);font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:22px;animation:rise .8s .18s both}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;color:var(--mute);background:#FFFDF8;border:1px solid var(--line);padding:7px 12px;border-radius:999px}
+.chip svg{flex:0 0 auto}
+.chip.rose{color:#8C4F58;background:#FCEFEC;border-color:#F0D8D3}
+.chip.sage{color:#5E7354;background:#F1F5EC;border-color:#DDE7D4}
+.chip.sky{color:#5A7285;background:#EFF4F7;border-color:#D9E4EB}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;animation:rise .8s .24s both}
+.hero-note{margin-top:14px;font-size:12px;color:var(--faint);letter-spacing:-.01em;animation:rise .8s .3s both}
+.hero-note b{color:#8C6A5F;font-weight:700}
+
+/* ---------- 편지 카드 (운영 안내) ---------- */
+.note{
+  position:relative;background:linear-gradient(180deg,#FFFDF8 0%,#FFF9EE 100%);
+  border:1px solid #E9DAC4;border-radius:18px;padding:clamp(24px,3.2vw,32px);
+  box-shadow:var(--shadow-lg);animation:rise .9s .16s both
+}
+.note::before{content:"";position:absolute;inset:9px;border:1px dashed #EADBC5;border-radius:12px;pointer-events:none}
+@media(min-width:960px){.note{transform:rotate(-1.1deg);transform-origin:50% 60%}}
+@media(max-width:959px){.note{max-width:620px;margin:0 auto}}
+.note > *{position:relative;z-index:1}
+.note-kicker{font-family:var(--serif);font-size:10px;font-weight:600;letter-spacing:.24em;color:var(--rose);text-transform:uppercase}
+.note h2{margin-top:10px;font-family:var(--serif);font-size:clamp(19px,2.2vw,22px);font-weight:600;line-height:1.45;padding-right:76px}
+.note-list{margin:20px 0 0;padding:0;list-style:none;display:grid;gap:16px}
+.note-list li{display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start}
+.note-list .ico{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:#FBF0E4;color:var(--rose-deep);border:1px solid #F2E2D2;margin-top:1px}
+.note-list .ico.l2{background:#F1F4EC;color:#5E7354;border-color:#E2EAD9}
+.note-list .ico.l3{background:#F0F3F7;color:#5A7285;border-color:#E0E8EF}
+.note-list b{display:block;font-size:13px;letter-spacing:-.01em;font-weight:800;line-height:1.5}
+.note-list span{display:block;margin-top:3px;font-size:12.5px;color:var(--mute);line-height:1.7}
+.note-foot{margin-top:20px;padding-top:14px;border-top:1px dashed #E7D8C2;display:flex;align-items:center;justify-content:space-between;gap:10px;font-family:var(--hand);font-size:12px;color:#9C8577}
+.note-foot .sig{letter-spacing:.02em}
+.note-stamp{
+  position:absolute;right:clamp(18px,2.6vw,24px);top:clamp(18px,2.6vw,24px);z-index:2;
+  width:64px;height:80px;padding:5px;border:1.5px dashed #DCC0BC;border-radius:5px;background:rgba(255,253,248,.55);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  color:rgba(140,79,88,.62);text-align:center;transform:rotate(2.4deg);overflow:hidden
+}
+.note-stamp .nm{font-family:var(--serif);font-size:9px;font-weight:600;line-height:1.5;letter-spacing:.08em}
+.note-stamp .bar{width:26px;height:2px;border-radius:2px;background:var(--rainbow);opacity:.65;margin:2px 0}
+.note-stamp .hd{font-size:6px;font-weight:700;letter-spacing:0;opacity:.8;max-width:100%;overflow:hidden}
+@media(max-width:959px){.note h2{padding-right:76px}.note-stamp{width:58px;height:72px}}
+@media(max-width:400px){.note-stamp{width:52px;height:66px}.note h2{padding-right:62px}}
+
+/* ---------- steps ---------- */
+.steps{position:relative;background:linear-gradient(180deg,#F8EFE1,#FBF4E8);border-bottom:1px solid var(--line-2)}
+.steps-in{max-width:1120px;margin:0 auto;padding:6px 24px;display:grid;gap:0}
+.step{position:relative;padding:22px 0;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.step + .step{border-top:1px dashed #E6D6BE}
+.step .n{font-family:var(--serif);font-size:15px;font-weight:600;color:#B08C7E;display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:#FFFDF8;border:1px solid #EDDCC4;box-shadow:0 6px 14px -12px rgba(108,70,82,.6)}
+.step b{display:block;font-size:13.5px;letter-spacing:-.01em;margin-top:6px}
+.step span{display:block;font-size:12.5px;color:var(--mute);margin-top:5px;line-height:1.7;max-width:40ch}
+@media(min-width:880px){
+  .steps-in{grid-template-columns:repeat(3,1fr);gap:0;padding:8px 24px}
+  .step{padding:28px 26px;border-top:0}
+  .step + .step{border-top:0;border-left:1px dashed #E6D6BE}
+  .step:first-child{padding-left:0}
+  .step:last-child{padding-right:0}
+}
+
+/* ---------- section shell ---------- */
+.sec{padding:clamp(52px,7vw,92px) 0}
+#desk,#guide,#privacy,.closing{scroll-margin-top:82px}
+.sec-head{max-width:62ch}
+.sec-head.center{margin:0 auto;text-align:center;max-width:64ch}
+.tagline{display:inline-flex;align-items:center;gap:10px;font-size:10.5px;font-weight:800;letter-spacing:.21em;color:var(--rose-deep);text-transform:uppercase}
+.tagline::before{content:"";width:26px;height:2px;border-radius:2px;background:var(--rainbow)}
+.sec-head.center .tagline::after{content:"";width:26px;height:2px;border-radius:2px;background:var(--rainbow)}
+.sec-head h2{margin-top:14px;font-family:var(--serif);font-size:clamp(24px,3.1vw,33px);font-weight:600;letter-spacing:-.03em;line-height:1.42}
+.sec-head p{margin-top:14px;color:var(--mute);font-size:14.5px;line-height:1.82}
+.sec-head p b{color:var(--ink);font-weight:800}
+
+/* ---------- form ---------- */
+.form-card{max-width:840px;margin:clamp(28px,4vw,44px) auto 0}
+.card{
+  position:relative;background:linear-gradient(180deg,#FFFDF9 0%,#FFFBF2 100%);
+  border:1px solid #E8D9C4;border-radius:20px;box-shadow:var(--shadow)
+}
+.card::before{content:"";position:absolute;inset:8px;border:1px dashed #EFE2CF;border-radius:14px;pointer-events:none;z-index:0}
+.card-head{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 22px;border-bottom:1px solid var(--line-2);z-index:1}
+.card-head::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--rainbow);opacity:.4}
+.card-head h3{font-family:var(--serif);font-size:15px;font-weight:600;display:flex;align-items:center;gap:8px;letter-spacing:-.01em}
+.card-head h3 svg{color:var(--rose)}
+.card-head .who{font-size:11px;font-weight:700;color:var(--faint);text-align:right;letter-spacing:-.01em}
+@media(max-width:560px){.card-head .who{display:none}}
+.form{padding:clamp(20px,3vw,28px);position:relative;z-index:1}
+.fld{display:grid;gap:7px}
+.form > * + *{margin-top:18px}
+.fld > label,.flabel{font-size:12.5px;font-weight:800;letter-spacing:-.01em;color:#3B322C}
+.fld .req{color:var(--rose);margin-left:2px}
+.fld .opt{font-weight:600;color:var(--faint);font-size:11.5px;margin-left:4px}
+.hint{font-size:11.5px;color:var(--faint);line-height:1.65;display:flex;justify-content:space-between;gap:6px 12px;flex-wrap:wrap}
+.hint .cnt{white-space:nowrap;font-variant-numeric:tabular-nums;letter-spacing:.02em;margin-left:auto}
+.input,.textarea{
+  width:100%;height:48px;padding:0 14px;border:1px solid #E9DBC7;border-radius:12px;background:#FFFDF9;color:var(--ink);
+  font:inherit;font-size:14.5px;transition:border-color .15s, box-shadow .15s, background .15s
+}
+.textarea{
+  height:auto;min-height:260px;padding:16px 18px 18px 40px;resize:vertical;line-height:1.95;
+  font-family:var(--hand);font-size:16px;letter-spacing:-.01em;
+  background-color:#FFFDF9;background-repeat:no-repeat;
+  background-image:linear-gradient(to right, rgba(179,116,123,0) 0 24px, rgba(179,116,123,.32) 24px 25px, rgba(179,116,123,0) 25px)
+}
+.input:hover,.textarea:hover{border-color:#DCC9B0;background:#fff}
+.input:focus,.textarea:focus{outline:none;border-color:#C48E92;box-shadow:0 0 0 3px rgba(179,116,123,.14);background-color:#fff}
+.input::placeholder,.textarea::placeholder{color:#B5A697;font-family:Pretendard,sans-serif;font-size:13.5px}
+.textarea::placeholder{font-family:var(--hand);font-size:14.5px}
+.input[aria-invalid="true"],.textarea[aria-invalid="true"]{border-color:#B8452A;box-shadow:0 0 0 3px rgba(184,69,42,.1)}
+.err{font-size:11.5px;font-weight:700;color:#B8452A;display:none}
+.err.on{display:block}
+.two{display:grid;gap:18px}
+@media(min-width:580px){.two{grid-template-columns:1fr 1fr}}
+
+.writing-note{margin-top:10px;border:1px dashed #E7D6BE;border-radius:12px;background:linear-gradient(180deg,#FFFCF5,#FDF7EB);padding:13px 15px 14px}
+.writing-note .ttl{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:800;letter-spacing:.13em;color:var(--rose-deep);text-transform:uppercase}
+.writing-note ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.writing-note li{position:relative;padding-left:13px;font-size:12px;color:#7A695C;line-height:1.72}
+.writing-note li::before{content:"";position:absolute;left:0;top:.72em;width:4px;height:4px;border-radius:50%;background:#D3B49B}
+
+.consents{margin-top:20px;display:grid;gap:10px}
+.consent{border:1px solid var(--line);border-radius:14px;background:linear-gradient(180deg,#FFFCF6,#FDF7EC);padding:14px 16px;transition:border-color .15s, background .15s}
+.consent label{display:flex;gap:11px;align-items:flex-start;cursor:pointer;font-size:13px;font-weight:700;line-height:1.6}
+.consent input{accent-color:var(--rose-deep);width:18px;height:18px;flex:0 0 auto;margin-top:2px}
+.consent .sub{display:block;margin-top:4px;font-weight:500;font-size:11.5px;color:var(--mute);line-height:1.65}
+.consent.bad{border-color:#C0674E;background:#FDF3F0}
+.reveal-opts{display:grid;gap:8px;margin-top:2px}
+.reveal-opt{display:flex;gap:11px;align-items:flex-start;cursor:pointer;border:1px solid var(--line);border-radius:13px;background:linear-gradient(180deg,#FFFCF6,#FDF7EC);padding:12px 14px;font-size:12.5px;font-weight:700;line-height:1.6;transition:border-color .15s, background .15s}
+.reveal-opt:hover{border-color:#DCC9B0}
+.reveal-opt input{accent-color:var(--rose-deep);width:18px;height:18px;flex:0 0 auto;margin-top:2px}
+.reveal-opt .sub{display:block;margin-top:3px;font-weight:500;font-size:11.5px;color:var(--mute);line-height:1.65}
+details.more{margin-top:10px;border-top:1px dashed #E6D6BE;padding-top:10px}
+details.more summary{cursor:pointer;list-style:none;font-size:11.5px;font-weight:700;color:var(--rose-deep);display:inline-flex;align-items:center;gap:6px}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary::before{content:"+";font-size:12px;line-height:1}
+details.more[open] summary::before{content:"–"}
+details.more .pv{margin-top:9px;font-size:11.5px;color:var(--mute);line-height:1.85}
+details.more .pv b{color:var(--ink)}
+
+.form-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:20px}
+.form-actions .btn{flex:1 1 220px}
+.form-actions .btn.line{flex:0 1 auto}
+@media(max-width:600px){.form-actions .btn,.form-actions .btn.line{flex:1 1 100%}}
+.form-note{margin-top:12px;font-size:11.5px;color:var(--faint);line-height:1.7}
+#status{display:none;margin-top:14px;font-size:12.5px;font-weight:700;color:#B8452A;line-height:1.65}
+#status.on{display:block}
+
+.receipt{margin-top:18px;border:1px solid #DCE5D1;background:linear-gradient(180deg,#F6FAF0,#FFFDF8);border-radius:14px;padding:18px;display:none;position:relative;overflow:hidden}
+.receipt::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--rainbow);opacity:.5}
+.receipt.on{display:block}
+.receipt h4{font-family:var(--serif);font-size:14.5px;font-weight:600;display:flex;align-items:center;gap:8px;color:#4F6B43;letter-spacing:-.01em}
+.receipt p{margin-top:9px;font-size:12.5px;color:var(--mute);line-height:1.75}
+.receipt .sum{margin-top:11px;padding:11px 13px;border-radius:10px;background:rgba(255,255,255,.8);border:1px solid #E7EEDF;font-size:12px;color:var(--ink);line-height:1.65}
+.receipt .sum b{font-weight:800}
+.receipt .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}
+.receipt .warn-note{margin-top:11px;font-size:11.5px;color:#96602F;line-height:1.65;display:none;padding:10px 12px;border-radius:9px;background:rgba(246,236,220,.7);border:1px solid #ECDCC4}
+.receipt .warn-note.on{display:block}
+
+/* ---------- info ---------- */
+.info-grid{display:grid;gap:14px;margin-top:clamp(26px,3.4vw,36px)}
+@media(min-width:800px){.info-grid{grid-template-columns:repeat(2,1fr);gap:16px}}
+.info{position:relative;background:linear-gradient(180deg,#FFFDF8,#FFFBF2);border:1px solid #EBDCC7;border-radius:16px;padding:22px 22px 24px;box-shadow:0 1px 2px rgba(74,52,40,.03);overflow:hidden;transition:transform .18s, box-shadow .18s}
+.info::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--rainbow);opacity:.5}
+.info:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.info h3{font-family:var(--serif);font-size:14.5px;font-weight:600;display:flex;align-items:center;gap:10px;letter-spacing:-.01em;line-height:1.5}
+.info h3 .k{width:26px;height:26px;border-radius:50%;background:#FBF1E3;border:1px solid #F0E0CB;color:#A8796F;font-family:var(--serif);font-size:10px;font-weight:600;display:grid;place-items:center;flex:0 0 auto;letter-spacing:.02em}
+.info p{margin-top:11px;font-size:12.5px;color:var(--mute);line-height:1.85}
+.info p + p{margin-top:7px}
+.info p b{color:var(--ink);font-weight:800}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:10px;margin-top:28px;max-width:880px}
+details.qa{background:linear-gradient(180deg,#FFFDF9,#FFFBF3);border:1px solid #EADCC7;border-radius:14px;transition:border-color .18s, box-shadow .18s}
+details.qa summary{list-style:none;cursor:pointer;padding:16px 18px;font-family:var(--serif);font-size:14px;font-weight:600;display:flex;justify-content:space-between;gap:14px;align-items:center;letter-spacing:-.015em;line-height:1.55}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::after{content:"+";flex:0 0 auto;width:24px;height:24px;border-radius:50%;border:1px solid #E8D8C2;display:grid;place-items:center;font-family:Pretendard,sans-serif;font-size:13px;font-weight:700;color:#B08C7E;background:#FFFDF8}
+details.qa[open]{border-color:#E3CBC8;box-shadow:0 12px 28px -26px rgba(108,70,82,.6)}
+details.qa[open] summary::after{content:"–";color:var(--rose-deep);border-color:#E4C6C4}
+details.qa p{padding:0 18px 18px;font-size:12.5px;color:var(--mute);line-height:1.9;max-width:68ch}
+
+/* ---------- closing ---------- */
+.closing{position:relative;padding:clamp(46px,6vw,76px) 0 clamp(64px,8vw,110px);text-align:center;overflow:hidden;border-top:1px solid var(--line-2);
+  background:
+    radial-gradient(70% 80% at 50% 20%, rgba(255,252,246,.96) 0%, rgba(255,252,246,0) 62%),
+    radial-gradient(80% 100% at 50% 120%, rgba(233,167,174,.2), rgba(233,167,174,0) 62%),
+    linear-gradient(180deg,#FBF3E6,#FDF7EC)}
+.closing-in{position:relative;z-index:1;max-width:640px;margin:0 auto}
+.closing-mark{margin:0 auto 22px;opacity:.8}
+.closing-quote{font-family:var(--serif);font-size:clamp(21px,3vw,29px);font-weight:500;line-height:1.65;letter-spacing:-.03em;color:#4B3D34}
+.closing-sub{margin-top:16px;font-size:13.5px;color:var(--mute);line-height:1.85}
+.closing .btn{margin-top:24px}
+.closing-arc{position:absolute;left:50%;bottom:-290px;transform:translateX(-50%);width:980px;pointer-events:none;
+  -webkit-mask-image:linear-gradient(to bottom,rgba(0,0,0,0) 12%,rgba(0,0,0,.45) 50%,#000 92%);
+  mask-image:linear-gradient(to bottom,rgba(0,0,0,0) 12%,rgba(0,0,0,.45) 50%,#000 92%)}
+@media(max-width:640px){.closing-arc{width:640px;bottom:-200px}}
+
+/* ---------- footer ---------- */
+.foot{position:relative;background:#302722;color:#CDBBAA;padding:0 0 38px;font-size:12px}
+.foot::before{content:"";display:block;height:4px;background:var(--rainbow);opacity:.85}
+.foot .wrap{padding-top:clamp(34px,4.6vw,50px)}
+.foot-in{display:grid;gap:22px}
+@media(min-width:760px){.foot-in{grid-template-columns:1.6fr 1fr 1fr;gap:30px}}
+.foot h4{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#A28F7D;font-weight:800}
+.foot ul{margin:11px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.foot a{text-decoration:none;color:#CDBBAA;transition:color .15s}
+.foot a:hover{color:#FFF7EC;text-decoration:underline;text-underline-offset:3px}
+.foot .brand-line{font-family:var(--serif);font-weight:600;color:#FAF0E2;font-size:15px;letter-spacing:-.01em}
+.foot .desc{color:#B7A493;line-height:1.85;max-width:46ch;margin-top:10px}
+.foot .legal{margin-top:26px;padding-top:16px;border-top:1px solid rgba(250,240,226,.12);font-size:10.5px;line-height:1.9;color:#9C8877}
+
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,18px);z-index:120;background:#2B2521;color:#FFFDF8;font-size:12.5px;font-weight:700;padding:12px 18px;border-radius:12px;box-shadow:0 22px 44px -24px rgba(0,0,0,.7);opacity:0;pointer-events:none;transition:opacity .22s, transform .22s;max-width:calc(100vw - 32px);text-align:center;line-height:1.55}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition-duration:.01ms !important;animation-duration:.01ms !important;animation-delay:0s !important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#desk">사연 쓰기로 바로 가기</a>
+<div class="rainbow-rule" aria-hidden="true"></div>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top">
+      <span class="mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+          <path d="M6.2 7.4a7.6 7.6 0 0 1 11.6 0" stroke="#E3A184" stroke-width="1.3" stroke-linecap="round"/>
+          <path d="M4.6 9.6a10 10 0 0 1 14.8 0" stroke="#B4A6C7" stroke-width="1.1" stroke-linecap="round" opacity=".8"/>
+          <rect x="4.4" y="10.4" width="15.2" height="10" rx="2.2" stroke="#8C4F58" stroke-width="1.4"/>
+          <path d="m5.2 11.6 6.8 4.7 6.8-4.7" stroke="#8C4F58" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      무지개 우편함 <em>무지개 우체국</em>
+    </a>
+    <span class="nav-sp"></span>
+    <a class="ig" href="https://www.instagram.com/mujigae_post/" target="_blank" rel="noopener noreferrer">
+      <svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2.5" y="2.5" width="15" height="15" rx="4.5" stroke="currentColor" stroke-width="1.6"/><circle cx="10" cy="10" r="3.6" stroke="currentColor" stroke-width="1.6"/><circle cx="14.6" cy="5.6" r="1.1" fill="currentColor"/></svg>
+      <span class="full">@mujigae_post</span>
+    </a>
+    <a class="btn small" href="#desk">사연 보내기</a>
+  </div>
+</nav>
+
+<main id="main">
+  <section class="hero" id="top">
+    <svg class="hero-rainbow" viewBox="0 0 420 240" fill="none" aria-hidden="true">
+      <g stroke-linecap="butt">
+        <circle cx="210" cy="250" r="206" stroke="#EBB0B6" stroke-width="12" opacity=".46"/>
+        <circle cx="210" cy="250" r="194" stroke="#EFC596" stroke-width="12" opacity=".44"/>
+        <circle cx="210" cy="250" r="182" stroke="#EBD69B" stroke-width="12" opacity=".42"/>
+        <circle cx="210" cy="250" r="170" stroke="#B0C8A2" stroke-width="12" opacity=".40"/>
+        <circle cx="210" cy="250" r="158" stroke="#9EBCCB" stroke-width="12" opacity=".38"/>
+        <circle cx="210" cy="250" r="146" stroke="#B7A9CA" stroke-width="12" opacity=".36"/>
+      </g>
+    </svg>
+    <div class="hero-in">
+      <div>
+        <p class="eyebrow">
+          <svg width="30" height="16" viewBox="0 0 30 16" fill="none" aria-hidden="true">
+            <path d="M3 15a12 12 0 0 1 24 0" stroke="#E9A7AE" stroke-width="2" stroke-linecap="round"/>
+            <path d="M6.6 15a8.4 8.4 0 0 1 16.8 0" stroke="#EAD594" stroke-width="2" stroke-linecap="round"/>
+            <path d="M10.2 15a4.8 4.8 0 0 1 9.6 0" stroke="#AEC79F" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          Letters across the rainbow bridge
+        </p>
+        <h1>아이와 있었던 일을<span>편지로 들려주세요</span></h1>
+        <div class="brush" aria-hidden="true"></div>
+        <p class="lede">무지개다리 건넌 아이와 함께했던 소중한 기억을 적어 보내 주세요. 무지개 우체국 운영자(<b>@mujigae_post</b>)가 한 통 한 통 정성껏 읽고, 인스타툰과 숏폼 이야기로 엮어 전해드립니다.</p>
+        <div class="chips">
+          <span class="chip rose">
+            <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 13.2S2.6 10 2.6 6.3A2.9 2.9 0 0 1 8 4.6a2.9 2.9 0 0 1 5.4 1.7C13.4 10 8 13.2 8 13.2Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+            정성껏 읽습니다
+          </span>
+          <span class="chip sage">
+            <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 7.6V5.2c0-2 1.6-3.4 5-3.4s5 1.4 5 3.4v2.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><rect x="2.2" y="7.2" width="11.6" height="6.4" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="M6.4 10.4h3.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            이름 공개는 선택입니다
+          </span>
+          <span class="chip sky">
+            <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="3.2" y="6.8" width="9.6" height="7" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="M5.6 6.8V5.4a2.4 2.4 0 0 1 4.8 0v1.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            서버에 저장하지 않음
+          </span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn" href="#desk">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 4.2h12v7.6H2z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="m2.4 4.8 5.6 4 5.6-4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            사연 보내기
+          </a>
+          <a class="btn line" href="#guide">어떻게 전해지나요</a>
+        </div>
+        <p class="hero-note">사연은 <b>길어도 괜찮습니다.</b> 천천히, 적고 싶은 만큼 적어 주세요.</p>
+      </div>
+
+      <div class="note">
+        <span class="note-stamp" aria-hidden="true">
+          <span class="nm">무지개<br>우체국</span>
+          <span class="bar"></span>
+          <span class="hd">@mujigae_post</span>
+        </span>
+        <p class="note-kicker">A letter's journey</p>
+        <h2>한 통의 편지가<br>이야기가 되기까지</h2>
+        <ul class="note-list">
+          <li>
+            <span class="ico" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M8 13.2S2.6 10 2.6 6.3A2.9 2.9 0 0 1 8 4.6a2.9 2.9 0 0 1 5.4 1.7C13.4 10 8 13.2 8 13.2Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></span>
+            <div><b>먼저, 끝까지 읽습니다</b><span>보내주신 사연은 한 통도 빠짐없이, 천천히 정성껏 읽습니다.</span></div>
+          </li>
+          <li>
+            <span class="ico l2" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 7.6V5.2c0-2 1.6-3.4 5-3.4s5 1.4 5 3.4v2.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><rect x="2.2" y="7.2" width="11.6" height="6.4" rx="2" stroke="currentColor" stroke-width="1.4"/></svg></span>
+            <div><b>이름 공개는 직접 선택하실 수 있습니다</b><span>아이 이름과 보호자 이름은 기본적으로 익명으로 다듬고, 원하시면 그대로 공개하도록 선택하실 수 있습니다. 연락처는 콘텐츠에 쓰지 않습니다.</span></div>
+          </li>
+          <li>
+            <span class="ico l3" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M2 4.2h12v7.6H2z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="m2.4 4.8 5.6 4 5.6-4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div><b>궁금하시면 알려드립니다</b><span>제작 일정이나 공개 여부는 원하실 경우 남겨주신 이메일로 안내해 드립니다.</span></div>
+          </li>
+        </ul>
+        <p class="note-foot"><span class="sig">— 무지개 우체국 드림</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps" id="guide">
+    <div class="steps-in">
+      <div class="step">
+        <span class="n" aria-hidden="true">01</span>
+        <div><b>사연을 적어 보냅니다</b><span>아이 이름, 떠나보낸 날, 아이와 있었던 일을 적어 주세요. 이름 공개 여부는 직접 고르시고, 보호자 이름과 이메일은 적고 싶은 만큼만.</span></div>
+      </div>
+      <div class="step">
+        <span class="n" aria-hidden="true">02</span>
+        <div><b>운영자가 정성껏 읽습니다</b><span>보내주신 사연을 운영자가 직접, 한 통씩 천천히 읽습니다.</span></div>
+      </div>
+      <div class="step">
+        <span class="n" aria-hidden="true">03</span>
+        <div><b>인스타툰·숏폼 이야기로</b><span>읽으며 마음에 오래 남은 이야기를 그림과 목소리로 엮어 @mujigae_post에 전합니다.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="desk">
+    <div class="wrap">
+      <div class="sec-head center">
+        <span class="tagline">Write &amp; send</span>
+        <h2>사연 보내기</h2>
+        <p>적어 주신 사연은 <b>운영자에게 전달되는 편지</b>입니다. 이 화면은 서버나 공개 저장소에 아무것도 저장하지 않고, 보내기를 누르면 메일 앱에 내용이 채워집니다.</p>
+      </div>
+
+      <div class="form-card">
+        <div class="card">
+          <div class="card-head">
+            <h3>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 4.2h12v7.6H2z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="m2.4 4.8 5.6 4 5.6-4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              사연 접수
+            </h3>
+            <span class="who">받는 곳 · 무지개 우체국 운영자(@mujigae_post)</span>
+          </div>
+          <form class="form" id="letterForm" novalidate>
+            <div class="two">
+              <div class="fld">
+                <label for="petName">아이 이름 <span class="req">*</span></label>
+                <input class="input" id="petName" type="text" maxlength="12" placeholder="예) 보리" autocomplete="off" aria-describedby="nameHelp err-name">
+                <p class="hint" id="nameHelp"><span>아이를 부르던 이름이면 충분합니다.</span><span class="cnt" id="nameLen">0 / 12</span></p>
+                <p class="err" id="err-name">아이의 이름을 적어 주세요.</p>
+              </div>
+              <div class="fld">
+                <label for="date">떠나보낸 날 <span class="opt">(선택)</span></label>
+                <input class="input" id="date" type="date" aria-describedby="dateHelp">
+                <p class="hint" id="dateHelp"><span>적지 않으면 표시하지 않습니다.</span><span class="cnt" id="datePretty"></span></p>
+              </div>
+            </div>
+
+            <div class="fld">
+              <label for="letter">아이와 있었던 일 <span class="req">*</span></label>
+              <textarea class="textarea" id="letter" maxlength="3000" placeholder="그 아이와 있었던 일, 하고 싶었던 말을 편하게 적어 주세요. 길어도 괜찮습니다." aria-describedby="letterHelp err-letter"></textarea>
+              <p class="hint" id="letterHelp"><span>여기에 쓴 내용이 그대로 운영자에게 전달됩니다.</span><span class="cnt" id="letterLen">0 / 3,000</span></p>
+              <p class="err" id="err-letter">사연을 5자 이상 적어 주세요.</p>
+              <div class="writing-note">
+                <p class="ttl">
+                  <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.4"/><path d="M8 7v4M8 5.1v.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                  적어 주시기 전에
+                </p>
+                <ul>
+                  <li>사연은 길어도 괜찮습니다. 다만 이야기의 흐름이 잘 보이도록 정리해서 적어 주시면 감사하겠습니다.</li>
+                  <li>콘텐츠로 제작하는 과정에서 일부 내용이 각색·편집될 수 있습니다.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="two">
+              <div class="fld">
+                <label for="guardian">보호자 이름 <span class="opt">(선택)</span></label>
+                <input class="input" id="guardian" type="text" maxlength="12" placeholder="비워 두셔도 괜찮습니다" autocomplete="off">
+                <p class="hint"><span>아래에서 공개를 선택하셨을 때만 콘텐츠에 쓰입니다.</span></p>
+              </div>
+              <div class="fld">
+                <label for="replyEmail">회신 이메일 <span class="opt">(선택)</span></label>
+                <input class="input" id="replyEmail" type="email" maxlength="80" placeholder="답장을 원하실 때만" autocomplete="email" aria-describedby="emailHelp err-email">
+                <p class="hint" id="emailHelp"><span>비워 두시면 회신하지 않습니다.</span></p>
+                <p class="err" id="err-email">이메일 형식을 확인해 주세요.</p>
+              </div>
+            </div>
+
+            <div class="fld">
+              <span class="flabel">콘텐츠에 이름 공개 <span class="opt">(선택)</span></span>
+              <p class="hint"><span>사연이 인스타툰·숏폼으로 엮일 때 이름을 어떻게 할지 선택해 주세요. 고르지 않으시면 모두 익명으로 다듬어 전해드립니다.</span></p>
+              <div class="reveal-opts">
+                <label class="reveal-opt" for="showPetName">
+                  <input type="checkbox" id="showPetName">
+                  <span>아이 이름을 그대로 공개<span class="sub">체크하지 않으면 아이 이름은 바꿔서 전합니다.</span></span>
+                </label>
+                <label class="reveal-opt" for="showGuardianName">
+                  <input type="checkbox" id="showGuardianName">
+                  <span>보호자 이름을 그대로 공개<span class="sub">보호자 이름을 적어 주셨을 때만 쓰입니다. 체크하지 않으면 콘텐츠에 쓰지 않습니다.</span></span>
+                </label>
+              </div>
+            </div>
+
+            <div class="consents">
+              <div class="consent" id="consent1Box">
+                <label for="agree1">
+                  <input type="checkbox" id="agree1">
+                  <span>개인정보 수집·이용에 동의합니다. <span class="req">(필수)</span>
+                    <span class="sub">사연 접수와 회신 목적으로만 사용하고, 서버에 저장하지 않습니다.</span>
+                  </span>
+                </label>
+                <details class="more">
+                  <summary>수집 항목과 보관 기간 보기</summary>
+                  <div class="pv">
+                    <b>수집 항목</b> — 아이 이름, 사연, 떠나보낸 날, (선택) 보호자 이름, (선택) 회신 이메일, (선택) 이름 공개 여부<br>
+                    <b>이용 목적</b> — 사연 접수·보관, 회신, 콘텐츠 제작 검토<br>
+                    <b>보관 기간</b> — 접수일로부터 1년. 삭제를 요청하시면 바로 파기합니다.<br>
+                    <b>전달 방식</b> — 이 페이지는 어떤 값도 서버나 데이터베이스에 저장하지 않습니다. '사연 보내기'를 누르면 메일 앱에 내용이 채워지고, 전송 버튼은 직접 눌러 주셔야 합니다. 메일은 운영자 메일함(<b>sysy1412@daum.net</b>)으로 갑니다.<br>
+                    <b>동의를 거부할 권리</b> — 동의하지 않으실 수 있으며, 이 경우 사연 전달이 되지 않습니다.
+                  </div>
+                </details>
+                <p class="err" id="err-agree1">사연을 전달하려면 개인정보 수집·이용 동의가 필요합니다.</p>
+              </div>
+
+              <div class="consent" id="consent2Box">
+                <label for="agree2">
+                  <input type="checkbox" id="agree2">
+                  <span>사연 활용 안내를 확인했습니다. <span class="req">(필수)</span>
+                    <span class="sub">읽으며 마음에 남은 이야기가 인스타툰·숏폼으로 엮일 수 있으며, 이름은 직접 선택하신 대로 익명 처리되거나 공개됨을 확인합니다.</span>
+                  </span>
+                </label>
+                <details class="more">
+                  <summary>어떻게 다뤄지는지 보기</summary>
+                  <div class="pv">
+                    <b>활용 범위</b> — 운영자가 사연을 정성껏 읽고, 인스타툰·숏폼 등 콘텐츠로 엮습니다.<br>
+                    <b>각색 안내</b> — 콘텐츠로 제작하는 과정에서 일부 내용이 각색·편집될 수 있습니다.<br>
+                    <b>이름 처리</b> — 아이 이름과 보호자 이름은 기본적으로 익명으로 다듬습니다. 사연을 보낼 때 공개를 선택하신 이름은 콘텐츠에 그대로 소개됩니다.<br>
+                    <b>연락처</b> — 이메일 등 연락처는 콘텐츠에 쓰지 않습니다.<br>
+                    <b>원치 않으실 때</b> — 콘텐츠에 쓰지 않기를 원하시면 <b>@mujigae_post</b> DM이나 메일로 알려 주세요. 바로 제외합니다.<br>
+                    <b>삭제 요청</b> — 보내주신 사연의 삭제를 요청하시면 지체 없이 파기합니다.
+                  </div>
+                </details>
+                <p class="err" id="err-agree2">사연 활용 안내 확인에 동의해 주세요.</p>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn" type="submit" id="sendBtn">운영자에게 사연 보내기</button>
+              <button class="btn line" type="button" id="copyBtn">사연 복사</button>
+            </div>
+            <p class="form-note">보내기를 누르면 메일 앱이 열립니다. 메일 앱이 없거나 사연이 아주 길다면 '사연 복사' 후 @mujigae_post DM으로 보내 주세요.</p>
+            <p id="status" role="alert" aria-live="assertive"></p>
+
+            <div class="receipt" id="receipt" role="status" aria-live="polite">
+              <h4><svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8.5l3.2 3.2L13.5 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>보낼 편지를 준비했습니다</h4>
+              <div class="sum" id="receiptSum"></div>
+              <p>메일 앱이 열렸다면 <b>전송 버튼</b>을 한 번 더 눌러 주세요. 열리지 않았다면 아래 버튼을 눌러 주세요. 복사해 DM으로 보내셔도 됩니다.</p>
+              <p class="warn-note" id="lengthWarn">사연이 길어 일부 메일 앱에서는 본문이 잘리거나 열리지 않을 수 있습니다. '사연 복사'로 보내시면 글이 온전히 전해집니다.</p>
+              <div class="acts">
+                <a class="btn small" id="mailLink" href="#">메일 앱에서 전송</a>
+                <button class="btn small line" type="button" id="copy2Btn">사연 복사</button>
+                <button class="btn small line" type="button" id="resetBtn">다시 쓰기</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0" id="privacy">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">How it's handled</span>
+        <h2>사연은 이렇게 다뤄집니다</h2>
+      </div>
+      <div class="info-grid">
+        <div class="info">
+          <h3><span class="k">01</span>공개된 곳에 저장하지 않습니다</h3>
+          <p>이 페이지는 GitHub Pages 같은 공개 저장소에 올라가는 정적 페이지입니다. 그래서 사연을 서버·DB·저장소로 보내지 않도록 만들었습니다. 입력한 내용은 화면 안에서만 쓰이고, 보내기를 누르면 메일 앱에 채워집니다.</p>
+          <p>새로고침하면 입력값은 사라집니다. 쿠키·분석 도구·추적 스크립트도 넣지 않았습니다.</p>
+        </div>
+        <div class="info">
+          <h3><span class="k">02</span>운영자만 읽습니다</h3>
+          <p>준비된 메일을 보내시면 <b>sysy1412@daum.net</b>(@mujigae_post 운영자) 메일함으로 도착합니다. 다른 사람에게 전달하거나 판매하지 않습니다.</p>
+          <p>메일 앱이 없다면 '사연 복사' 후 인스타그램 DM으로 보내 주세요.</p>
+        </div>
+        <div class="info">
+          <h3><span class="k">03</span>콘텐츠 속 이름은 선택하신 대로</h3>
+          <p>인스타툰이나 숏폼으로 만들 때는 아이 이름과 보호자 이름을 기본적으로 익명으로 다듬습니다. 원하시면 사연을 보낼 때 이름 공개를 선택하실 수 있고, 연락처는 콘텐츠에 쓰지 않습니다. 콘텐츠로 제작하는 과정에서 일부 내용이 각색·편집될 수 있습니다.</p>
+          <p>모든 사연을 그림으로 옮기지는 못하지만, 읽으며 마음에 오래 남은 이야기부터 하나씩 엮어 가고 있습니다. 원하시면 남겨주신 이메일로 제작 일정과 공개 여부를 안내해 드립니다.</p>
+        </div>
+        <div class="info">
+          <h3><span class="k">04</span>언제든 삭제를 요청할 수 있습니다</h3>
+          <p>보내주신 사연은 접수일로부터 1년간 보관하고, 삭제를 요청하시면 바로 파기합니다. 회신 이메일을 남기지 않으셨어도 아이 이름과 사연을 알려 주시면 찾아서 지워 드립니다.</p>
+        </div>
+      </div>
+
+      <div class="faq">
+        <details class="qa">
+          <summary>보냈는데 접수됐는지 알 수 있나요?</summary>
+          <p>메일은 직접 전송하셔야 도착합니다. 전송 후 별도의 자동 접수 알림은 보내지 않습니다. 회신 이메일을 남기셨다면 운영자가 확인 후 답장할 수 있습니다. 급하거나 확인이 필요하면 @mujigae_post DM으로 알려 주세요.</p>
+        </details>
+        <details class="qa">
+          <summary>모든 사연이 콘텐츠가 되나요?</summary>
+          <p>보내주신 사연은 하나도 빠짐없이 정성껏 읽습니다. 다만 모든 이야기를 그림으로 옮기지는 못하고, 읽는 동안 마음에 오래 남은 이야기부터 하나씩 인스타툰·숏폼으로 엮어 가고 있습니다.</p>
+        </details>
+        <details class="qa">
+          <summary>언제쯤 이야기로 만나볼 수 있나요?</summary>
+          <p>제작 일정과 공개 여부는 원하실 경우 남겨주신 이메일로 안내해 드립니다. 사연마다 이야기가 되는 속도가 달라 날짜를 미리 딱 잘라 말씀드리기는 어렵지만, 진행되는 대로 소식을 전해드리겠습니다. 급하게 궁금하시면 @mujigae_post DM으로도 알려 주세요.</p>
+        </details>
+        <details class="qa">
+          <summary>사연이 길어도 되나요?</summary>
+          <p>3,000자까지 적으실 수 있고, 길어도 괜찮습니다. 다만 이야기의 흐름이 잘 보이도록 정리해서 적어 주시면 더 좋습니다. 아주 길면 일부 메일 앱에서 본문이 잘릴 수 있어, 그럴 때는 '사연 복사'로 붙여 넣어 보내 주세요.</p>
+        </details>
+        <details class="qa">
+          <summary>이름을 꼭 적어야 하나요?</summary>
+          <p>아이를 부르던 이름을 적어 주세요. 이름을 적기 어려우시면 '우리 아이'처럼 적으셔도 괜찮습니다. 보호자 이름은 비워 두셔도 됩니다. 콘텐츠에 이름을 공개할지는 사연을 보낼 때 직접 고르실 수 있고, 고르지 않으시면 아이 이름은 바꾸고 보호자 이름은 콘텐츠에 쓰지 않습니다.</p>
+        </details>
+        <details class="qa">
+          <summary>콘텐츠에 이름을 공개하고 싶어요.</summary>
+          <p>사연을 보내실 때 '콘텐츠에 이름 공개'에서 아이 이름과 보호자 이름을 각각 고르실 수 있습니다. 선택하신 이름은 콘텐츠에 그대로 소개해 드립니다. 선택하지 않으시면 아이 이름은 익명으로 다듬고, 보호자 이름은 콘텐츠에 쓰지 않습니다. 보낸 뒤에 생각을 바꾸고 싶으시면 @mujigae_post DM이나 sysy1412@daum.net으로 알려 주세요.</p>
+        </details>
+        <details class="qa">
+          <summary>보낸 사연을 지우고 싶어요.</summary>
+          <p>@mujigae_post DM이나 sysy1412@daum.net으로 알려 주세요. 아이 이름과 사연을 알려 주시면 찾아서 바로 파기합니다.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <svg class="closing-arc" viewBox="0 0 420 240" fill="none" aria-hidden="true">
+      <g stroke-linecap="butt">
+        <circle cx="210" cy="250" r="206" stroke="#EBB0B6" stroke-width="12" opacity=".42"/>
+        <circle cx="210" cy="250" r="194" stroke="#EFC596" stroke-width="12" opacity=".40"/>
+        <circle cx="210" cy="250" r="182" stroke="#EBD69B" stroke-width="12" opacity=".38"/>
+        <circle cx="210" cy="250" r="170" stroke="#B0C8A2" stroke-width="12" opacity=".36"/>
+        <circle cx="210" cy="250" r="158" stroke="#9EBCCB" stroke-width="12" opacity=".34"/>
+        <circle cx="210" cy="250" r="146" stroke="#B7A9CA" stroke-width="12" opacity=".32"/>
+      </g>
+    </svg>
+    <div class="wrap">
+      <div class="closing-in">
+        <svg class="closing-mark" width="58" height="30" viewBox="0 0 58 30" fill="none" aria-hidden="true">
+          <path d="M5 28a24 24 0 0 1 48 0" stroke="#E9A7AE" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M10 28a19 19 0 0 1 38 0" stroke="#EDC08F" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M15 28a14 14 0 0 1 28 0" stroke="#EAD594" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M20 28a9 9 0 0 1 18 0" stroke="#AEC79F" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <p class="closing-quote">편지는 조금 늦게 도착해도,<br>마음은 그대로 닿으니까요.</p>
+        <p class="closing-sub">아이 이야기를 들려주시면, 무지개 우체국이 오래 간직하고 정성껏 엮어 전하겠습니다.</p>
+        <a class="btn" href="#desk">사연 보내기</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div>
+        <p class="brand-line">무지개 우편함 · 무지개 우체국</p>
+        <p class="desc">무지개다리 건넌 아이와 있었던 일을 받아 두는 곳입니다. 보내주신 사연은 운영자가 직접 읽고, 인스타툰과 숏폼 이야기로 엮어 전해드립니다.</p>
+      </div>
+      <div>
+        <h4>보내는 곳</h4>
+        <ul>
+          <li><a href="https://www.instagram.com/mujigae_post/" target="_blank" rel="noopener noreferrer">인스타그램 @mujigae_post</a></li>
+          <li><a href="mailto:sysy1412@daum.net">sysy1412@daum.net</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>이 페이지</h4>
+        <ul>
+          <li><a href="#desk">사연 보내기</a></li>
+          <li><a href="#privacy">개인정보·사연 활용 안내</a></li>
+          <li><a href="#guide">제작 과정</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      이 페이지는 검색에 노출되지 않도록 설정되어 있습니다. · 사연은 서버에 저장되지 않고 운영자 메일로만 전달됩니다.
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var CONFIG = {
+    EMAIL: 'sysy1412@daum.net',
+    /* Google Form 등 외부 접수 폼을 만들었다면 주소를 넣으세요.
+       값이 있으면 '사연 보내기'가 그 폼을 새 창으로 열고, 사연을 클립보드에 복사합니다. */
+    FORM_ENDPOINT: ''
+  };
+
+  var LETTER_MAX = 3000;
+
+  var $ = function(s){ return document.querySelector(s); };
+
+  var nameEl = $('#petName');
+  var letterEl = $('#letter');
+  var dateEl = $('#date');
+  var guardianEl = $('#guardian');
+  var emailEl = $('#replyEmail');
+  var showPetEl = $('#showPetName');
+  var showGuardianEl = $('#showGuardianName');
+  var agree1 = $('#agree1');
+  var agree2 = $('#agree2');
+  var statusEl = $('#status');
+  var receipt = $('#receipt');
+  var lengthWarn = $('#lengthWarn');
+  var lastMailto = '';
+  var lastBody = '';
+
+  function fmtDate(iso){
+    if(!iso) return '';
+    var parts = String(iso).split('-');
+    if(parts.length !== 3) return iso;
+    return parts[0] + '. ' + parts[1].replace(/^0/, '') + '. ' + parts[2].replace(/^0/, '') + '.';
+  }
+
+  function withComma(n){
+    return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  }
+
+  function stamp(){
+    var d = new Date();
+    var p = function(n){ return (n < 10 ? '0' : '') + n; };
+    return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()) + ' ' + p(d.getHours()) + ':' + p(d.getMinutes());
+  }
+
+  function updateCounts(){
+    $('#nameLen').textContent = nameEl.value.length + ' / 12';
+    $('#letterLen').textContent = withComma(letterEl.value.length) + ' / ' + withComma(LETTER_MAX);
+    $('#datePretty').textContent = dateEl.value ? fmtDate(dateEl.value) : '';
+  }
+
+  function collect(){
+    return {
+      name: nameEl.value.trim(),
+      letter: letterEl.value.trim(),
+      date: dateEl.value || '',
+      guardian: guardianEl.value.trim(),
+      email: emailEl.value.trim(),
+      showPetName: showPetEl.checked,
+      showGuardianName: showGuardianEl.checked,
+      agree1: agree1.checked,
+      agree2: agree2.checked
+    };
+  }
+
+  function clearErrors(){
+    ['name','letter','email','agree1','agree2'].forEach(function(k){
+      var e = document.getElementById('err-' + k);
+      if(e) e.classList.remove('on');
+    });
+    $('#consent1Box').classList.remove('bad');
+    $('#consent2Box').classList.remove('bad');
+    [nameEl, letterEl, emailEl].forEach(function(el){ el.setAttribute('aria-invalid','false'); });
+  }
+
+  function validate(d){
+    clearErrors();
+    var bad = [];
+    if(!d.name){
+      $('#err-name').textContent = '아이의 이름을 적어 주세요.';
+      $('#err-name').classList.add('on');
+      nameEl.setAttribute('aria-invalid','true');
+      bad.push('name');
+    }
+    if(d.letter.length < 5){
+      $('#err-letter').classList.add('on');
+      letterEl.setAttribute('aria-invalid','true');
+      bad.push('letter');
+    }
+    if(d.email && !/^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/.test(d.email)){
+      $('#err-email').classList.add('on');
+      emailEl.setAttribute('aria-invalid','true');
+      bad.push('email');
+    }
+    if(!d.agree1){
+      $('#err-agree1').classList.add('on');
+      $('#consent1Box').classList.add('bad');
+      bad.push('agree1');
+    }
+    if(!d.agree2){
+      $('#err-agree2').classList.add('on');
+      $('#consent2Box').classList.add('bad');
+      bad.push('agree2');
+    }
+    return bad;
+  }
+
+  function bodyLines(d){
+    return [
+      '[무지개 우체국 사연 접수]',
+      '',
+      '· 아이 이름: ' + d.name,
+      '· 아이 이름 공개: ' + (d.showPetName ? '공개' : '비공개(익명으로 바꿔 전달)'),
+      '· 떠나보낸 날: ' + (d.date ? fmtDate(d.date) : '(적지 않음)'),
+      '· 보호자 이름: ' + (d.guardian || '(적지 않음)'),
+      '· 보호자 이름 공개: ' + (d.showGuardianName ? (d.guardian ? '공개' : '공개 희망(이름 미입력)') : '비공개'),
+      '· 회신 이메일: ' + (d.email || '(없음)'),
+      '',
+      '아이와 있었던 일',
+      '----------------------------------------',
+      d.letter,
+      '----------------------------------------',
+      '',
+      '· 개인정보 수집·이용 동의: 동의함',
+      '· 사연 활용 안내 확인: 동의함',
+      '· 접수 시각: ' + stamp(),
+      '',
+      '이 사연은 무지개 우편함 페이지에서 작성되었습니다.'
+    ].join('\r\n');
+  }
+
+  function buildMailto(d){
+    var subject = '[무지개 우편함] ' + d.name + (d.date ? ' · ' + fmtDate(d.date) : '');
+    return 'mailto:' + CONFIG.EMAIL +
+      '?subject=' + encodeURIComponent(subject) +
+      '&body=' + encodeURIComponent(bodyLines(d));
+  }
+
+  function copyText(text){
+    return new Promise(function(resolve){
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ resolve(true); }, function(){ resolve(fallbackCopy(text)); });
+      } else { resolve(fallbackCopy(text)); }
+    });
+  }
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch(e){ return false; }
+  }
+
+  function esc(s){
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  var form = $('#letterForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    statusEl.classList.remove('on');
+    statusEl.textContent = '';
+    var d = collect();
+    var bad = validate(d);
+    if(bad.length){
+      receipt.classList.remove('on');
+      statusEl.textContent = '아직 보낼 수 없어요. 표시된 곳을 확인해 주세요.';
+      statusEl.classList.add('on');
+      var first = bad[0];
+      var el = first === 'name' ? nameEl : first === 'letter' ? letterEl : first === 'email' ? emailEl : first === 'agree1' ? agree1 : agree2;
+      if(el) el.focus();
+      toast('표시된 항목을 먼저 확인해 주세요.');
+      return;
+    }
+
+    lastBody = bodyLines(d);
+    var revealBits = [];
+    if(d.showPetName) revealBits.push('아이 이름 공개');
+    if(d.showGuardianName) revealBits.push('보호자 이름 공개');
+    var summary = '<b>' + esc(d.name) + '</b>' + (d.date ? ' · ' + esc(fmtDate(d.date)) : '') + ' · 사연 ' + withComma(d.letter.length) + '자' + (revealBits.length ? ' · ' + revealBits.join(' · ') : ' · 이름 비공개');
+
+    if(CONFIG.FORM_ENDPOINT && /^https:\/\//.test(CONFIG.FORM_ENDPOINT)){
+      var win = window.open(CONFIG.FORM_ENDPOINT, '_blank', 'noopener');
+      copyText(lastBody).then(function(ok){
+        $('#receiptSum').innerHTML = summary + ' · ' + (ok ? '사연이 클립보드에 복사되었습니다.' : '아래 \'사연 복사\'를 눌러 주세요.');
+        $('#mailLink').setAttribute('href', CONFIG.FORM_ENDPOINT);
+        $('#mailLink').textContent = '접수 폼 다시 열기';
+        receipt.classList.add('on');
+        if(!win) toast('새 창이 차단되었습니다. 팝업 허용을 확인해 주세요.');
+      });
+      return;
+    }
+
+    lastMailto = buildMailto(d);
+    $('#mailLink').setAttribute('href', lastMailto);
+    $('#mailLink').textContent = '메일 앱에서 전송';
+    $('#receiptSum').innerHTML = summary;
+    /* 긴 사연은 mailto 본문이 잘릴 수 있어 복사를 권합니다 */
+    lengthWarn.classList.toggle('on', d.letter.length > 1500 || lastMailto.length > 7000);
+    receipt.classList.add('on');
+    receipt.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+    /* 메일 앱 자동 열기 */
+    var a = document.createElement('a');
+    a.href = lastMailto;
+    a.style.display = 'none';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+
+    toast('보낼 편지를 준비했어요. 메일 앱에서 전송을 눌러 주세요.');
+    setTimeout(function(){ $('#mailLink').focus(); }, 300);
+  });
+
+  $('#copyBtn').addEventListener('click', function(){
+    var d = collect();
+    var bad = validate(d);
+    if(bad.length){
+      statusEl.textContent = '복사하기 전에 표시된 항목을 먼저 확인해 주세요.';
+      statusEl.classList.add('on');
+      var f = document.querySelector('[aria-invalid="true"]');
+      if(f) f.focus();
+      return;
+    }
+    lastBody = bodyLines(d);
+    copyText(lastBody).then(function(ok){
+      toast(ok ? '사연을 복사했어요. @mujigae_post DM에 붙여 넣어 보내 주세요.' : '복사에 실패했어요. 사연을 직접 선택해 주세요.');
+    });
+  });
+
+  $('#copy2Btn').addEventListener('click', function(){
+    copyText(lastBody || bodyLines(collect())).then(function(ok){
+      toast(ok ? '사연을 복사했어요.' : '복사에 실패했어요.');
+    });
+  });
+
+  $('#resetBtn').addEventListener('click', function(){
+    nameEl.value = ''; letterEl.value = ''; guardianEl.value = ''; emailEl.value = '';
+    dateEl.value = ''; showPetEl.checked = false; showGuardianEl.checked = false;
+    agree1.checked = false; agree2.checked = false;
+    clearErrors();
+    receipt.classList.remove('on');
+    statusEl.classList.remove('on');
+    statusEl.textContent = '';
+    lastMailto = ''; lastBody = '';
+    updateCounts();
+    nameEl.focus();
+    toast('처음부터 다시 쓸 수 있어요.');
+  });
+
+  /* 입력하면 오류 표시를 지웁니다 */
+  nameEl.addEventListener('input', function(){
+    nameEl.setAttribute('aria-invalid','false');
+    $('#err-name').classList.remove('on');
+    updateCounts();
+  });
+  letterEl.addEventListener('input', function(){
+    letterEl.setAttribute('aria-invalid','false');
+    $('#err-letter').classList.remove('on');
+    updateCounts();
+  });
+  emailEl.addEventListener('input', function(){
+    emailEl.setAttribute('aria-invalid','false');
+    $('#err-email').classList.remove('on');
+  });
+  dateEl.addEventListener('input', updateCounts);
+  agree1.addEventListener('change', function(){
+    if(agree1.checked){ $('#err-agree1').classList.remove('on'); $('#consent1Box').classList.remove('bad'); }
+  });
+  agree2.addEventListener('change', function(){
+    if(agree2.checked){ $('#err-agree2').classList.remove('on'); $('#consent2Box').classList.remove('bad'); }
+  });
+
+  /* toast */
+  var toastEl = $('#toast'), toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('on'); }, 3400);
+  }
+
+  updateCounts();
+})();
+</script>
+</body>
+</html>
